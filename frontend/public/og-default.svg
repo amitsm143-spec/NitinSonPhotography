@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAF9F6"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#A16207"/>
+  <text x="90" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="8" fill="#A16207">PHOTOJOURNALISM</text>
+  <text x="90" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="88" fill="#111111">Nitin Sonawane</text>
+  <text x="90" y="378" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#78716C">Thirty-five years of looking closely.</text>
+  <line x1="90" y1="450" x2="1110" y2="450" stroke="#E7E2D8" stroke-width="1"/>
+  <text x="90" y="510" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#1C1917">SOCIAL CAUSES · RURAL &amp; URBAN LIFE · DOCUMENTARY ESSAYS</text>
+  <text x="90" y="560" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#78716C">PRESS ARCHIVES · EXHIBITIONS · STREET DOCUMENTARY</text>
+  <circle cx="1080" cy="120" r="42" fill="none" stroke="#A16207" stroke-width="1.5"/>
+  <text x="1080" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#A16207">NS</text>
+</svg>
