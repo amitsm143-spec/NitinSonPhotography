@@ -1,5 +1,5 @@
 /**
- * Demo content for the Nitin Sonawane Photography archive.
+ * Demo content for the Photography Portfolio archive.
  * Every seeded record is illustrative and flagged `isPlaceholder`; replace it
  * with verified photographs, captions and press history before launch.
  * No real awards, venues or publication credits are asserted here.
@@ -22,7 +22,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
       "Long-form reportage on dignity, livelihood and the people who carry the cost of change.",
     editorialDescription:
       "For more than three decades, the camera has been a way of staying with a story after the news cycle has moved on. These frames follow rural debt, displacement, education and the quiet labour that holds communities together.",
-    seoTitle: "Social Causes & Human Rights — Nitin Sonawane Photography",
+    seoTitle: "Social Causes & Human Rights — Photography Portfolio",
     seoDescription:
       "Documentary photographs on livelihood, migration, education and human rights from three decades of Indian photojournalism.",
   },
@@ -33,7 +33,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
       "The everyday architecture of work, weather and belonging across Maharashtra and beyond.",
     editorialDescription:
       "Between the village and the city there is a daily negotiation — of water, wages, distance and belonging. This series records those ordinary hours with the patience they deserve.",
-    seoTitle: "Rural & Urban Life — Nitin Sonawane Photography",
+    seoTitle: "Rural & Urban Life — Photography Portfolio",
     seoDescription:
       "Street corners, fields, markets and working neighbourhoods photographed across India.",
   },
@@ -44,7 +44,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
       "Photographic essays built over months, with writing from the field.",
     editorialDescription:
       "An essay is an argument made slowly. These projects combine photographs with field notes, interviews and the kind of detail that only repeated visits can reveal.",
-    seoTitle: "Documentary Essays — Nitin Sonawane Photography",
+    seoTitle: "Documentary Essays — Photography Portfolio",
     seoDescription:
       "Photographic essays and field writing on migration, labour, monsoon and memory.",
   },
@@ -55,7 +55,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
       "Contact sheets, front pages and the working record of a newspaper life.",
     editorialDescription:
       "The archive is not only a set of pictures; it is a record of deadlines, editors, presses and the discipline of showing up. These pages revisit the newspaper years.",
-    seoTitle: "Press & Newspaper Archives — Nitin Sonawane Photography",
+    seoTitle: "Press & Newspaper Archives — Photography Portfolio",
     seoDescription:
       "Front pages, contact sheets and archive material from a thirty-five year newspaper career.",
   },
@@ -66,7 +66,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
       "Photographs re-composed for the wall, and the rooms that hold them.",
     editorialDescription:
       "Printing changes a photograph. These exhibitions bring reportage into a slower space, where scale, sequence and silence do part of the storytelling.",
-    seoTitle: "Exhibitions — Nitin Sonawane Photography",
+    seoTitle: "Exhibitions — Photography Portfolio",
     seoDescription:
       "Solo and group exhibition work, gallery installations and print editions.",
   },
@@ -77,7 +77,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
       "Unposed moments from the street, observed with curiosity and restraint.",
     editorialDescription:
       "The street rewards attention. A gesture, a reflection, a conversation half-heard — small evidence of a city thinking out loud.",
-    seoTitle: "Street & Documentary — Nitin Sonawane Photography",
+    seoTitle: "Street & Documentary — Photography Portfolio",
     seoDescription:
       "Candid street photography and observational documentary frames from Indian cities.",
   },
@@ -720,9 +720,9 @@ export const SEED_BTS = [
 export const SEED_BIO = {
   headline: "Thirty-five years of looking closely.",
   intro:
-    "Dr. Nitin Sonawane is a photojournalist, writer and documentary photographer whose work has spent more than three decades bringing light to social causes across India.",
+    "the Photographer is a photojournalist, writer and documentary photographer whose work has spent more than three decades bringing light to social causes across India.",
   narrative:
-    "<p>For over thirty-five years, Dr. Nitin Sonawane has worked at the intersection of photography and public interest. His assignments for newspapers, magazines and digital publications have taken him from the press rooms of Mumbai to drought-affected villages in Marathwada, from urban labour sites to the quiet interiors of rural homes.</p><p>His approach is patient and cumulative. Rather than chasing the single decisive frame, he returns to the same people and places over months and years, building essays that hold their context. Writing is part of the practice: field notes, captions and longer reportage accompany the photographs.</p><p>His work has been shown in solo and group exhibitions and is held in private and institutional collections. Alongside his photographic practice, he teaches and speaks about documentary ethics, visual storytelling and the responsibilities of the camera in public life.</p>",
+    "<p>For over thirty-five years, the Photographer has worked at the intersection of photography and public interest. His assignments for newspapers, magazines and digital publications have taken him from the press rooms of Mumbai to drought-affected villages in Marathwada, from urban labour sites to the quiet interiors of rural homes.</p><p>His approach is patient and cumulative. Rather than chasing the single decisive frame, he returns to the same people and places over months and years, building essays that hold their context. Writing is part of the practice: field notes, captions and longer reportage accompany the photographs.</p><p>His work has been shown in solo and group exhibitions and is held in private and institutional collections. Alongside his photographic practice, he teaches and speaks about documentary ethics, visual storytelling and the responsibilities of the camera in public life.</p>",
   quote:
     "A photograph is not the end of a conversation. It is the beginning of one.",
   approach:
@@ -858,7 +858,7 @@ export const SEED_AUTO_REPLIES = [
   {
     name: "General inquiry acknowledgement",
     inquiryType: "all",
-    subject: "Thank you for writing to Nitin Sonawane Photography",
+    subject: "Thank you for writing to Photography Portfolio",
     bodyHtml:
       "<p>Dear {{clientName}},</p><p>Thank you for your message about {{inquiryType}}. It has reached the studio and will be read personally.</p><p>I usually reply within two working days. If your enquiry is time-sensitive, please reply to this email with the date and I will do my best to respond sooner.</p><p>With warm regards,<br/>{{studioName}}</p><p style=\"color:#78716C;font-size:13px\">Received on {{date}}.</p>",
     active: true,
@@ -866,7 +866,7 @@ export const SEED_AUTO_REPLIES = [
   {
     name: "Print purchase acknowledgement",
     inquiryType: "Fine Art Print Purchase",
-    subject: "Your print enquiry — Nitin Sonawane Photography",
+    subject: "Your print enquiry — Photography Portfolio",
     bodyHtml:
       "<p>Dear {{clientName}},</p><p>Thank you for your interest in a fine art print. I have received your enquiry and will send available editions, sizes and shipping details within two working days.</p><p>If you can share the photograph title and your preferred size, that will help me respond more precisely.</p><p>Warm regards,<br/>{{studioName}}</p><p style=\"color:#78716C;font-size:13px\">Received on {{date}}.</p>",
     active: true,
@@ -875,14 +875,14 @@ export const SEED_AUTO_REPLIES = [
 
 export const SEED_SETTINGS = {
   key: "site",
-  studioName: "Nitin Sonawane Photography",
+  studioName: "Photography Portfolio",
   tagline:
-    "Photojournalism, documentary essays and the archive of Dr. Nitin Sonawane.",
-  contactEmail: "hello@nitinsonawanephotography.com",
+    "Photojournalism, documentary essays and the archive of the Photographer.",
+  contactEmail: "hello@example.com",
   phone: "+91 90000 00000",
   whatsapp: "919000000000",
   whatsappEnabled: true,
-  city: "Pune, Maharashtra, India",
+  city: "City, Country",
   imageProtection: true,
   socials: {
     instagram: "https://www.instagram.com/",
@@ -895,11 +895,11 @@ export const SEED_SETTINGS = {
     user: "",
     encryptedPass: "",
     fromEmail: "",
-    fromName: "Nitin Sonawane Photography",
+    fromName: "Photography Portfolio",
   },
-  seoTitle: "Nitin Sonawane Photography — Photojournalism & Documentary Archive",
+  seoTitle: "Photography Portfolio — Photojournalism & Documentary Archive",
   seoDescription:
-    "Thirty-five years of photojournalism: social causes, rural and urban life, documentary essays, exhibitions and the newspaper archive of Dr. Nitin Sonawane.",
+    "Thirty-five years of photojournalism: social causes, rural and urban life, documentary essays, exhibitions and the newspaper archive of the Photographer.",
 };
 
 export const SEED_INQUIRIES = [

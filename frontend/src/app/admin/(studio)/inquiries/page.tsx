@@ -289,7 +289,7 @@ export default function AdminInquiriesPage() {
               <div className="flex gap-2">
                 <a
                   href={`mailto:${active.email}?subject=${encodeURIComponent(
-                    `Re: your enquiry — Nitin Sonawane Photography`,
+                    `Re: your enquiry — Photography Portfolio`,
                   )}`}
                   className="inline-flex items-center gap-2 bg-ink px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.16em] text-paper hover:bg-bronze"
                 >

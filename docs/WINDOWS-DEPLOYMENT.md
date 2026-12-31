@@ -1,6 +1,6 @@
 # Windows Server deployment
 
-This is the production recipe for Nitin Sonawane Photography on Windows Server
+This is the production recipe for Photography Portfolio on Windows Server
 2019/2022/2025 with IIS. The public site and API are separate Node processes
 managed by PM2; IIS terminates TLS and reverse-proxies requests.
 
@@ -63,7 +63,7 @@ server. The `deploy\scripts\setup-iis.ps1` script performs this check for you.
 Recommended layout on the server:
 
 ```
-D:\inetpub\nitin-sonawane\
+D:\inetpub\photography-portfolio\
 ├─ app\                       repository checkout / deployment
 │  ├─ backend\
 │  ├─ frontend\
@@ -81,7 +81,7 @@ D:\inetpub\nitin-sonawane\
 ```
 
 Keeping uploads outside the application directory makes deployments and backups
-safer. Set `UPLOAD_DIR=D:/inetpub/nitin-sonawane/storage/uploads` in
+safer. Set `UPLOAD_DIR=D:/inetpub/photography-portfolio/storage/uploads` in
 `backend\.env`; the API creates the subdirectories on startup.
 
 The IIS site root must contain **only** `web.config`. Do not point IIS at
@@ -101,10 +101,10 @@ Grant that account:
 
 | Path | Permission |
 | --- | --- |
-| `D:\inetpub\nitin-sonawane\app` | Read & execute |
-| `D:\inetpub\nitin-sonawane\storage` | Modify |
-| `D:\inetpub\nitin-sonawane\logs` | Modify |
-| `D:\inetpub\nitin-sonawane\site` | Read & execute |
+| `D:\inetpub\photography-portfolio\app` | Read & execute |
+| `D:\inetpub\photography-portfolio\storage` | Modify |
+| `D:\inetpub\photography-portfolio\logs` | Modify |
+| `D:\inetpub\photography-portfolio\site` | Read & execute |
 | MongoDB | Network access to 127.0.0.1:27017 |
 
 The IIS application pool identity only needs read access to the site root and
@@ -169,7 +169,7 @@ security:
 Create a database user and use a connection string such as:
 
 ```
-mongodb://photosite:<password>@127.0.0.1:27017/nitin_sonawane_photography?authSource=nitin_sonawane_photography
+mongodb://photosite:<password>@127.0.0.1:27017/photography_portfolio?authSource=photography_portfolio
 ```
 
 ---
@@ -192,18 +192,18 @@ Required production values:
 NODE_ENV=production
 PORT=4000
 MONGODB_URI=mongodb://...
-SITE_URL=https://nitinsonawanephotography.com
+SITE_URL=https://example.com
 
 JWT_ACCESS_SECRET=<48+ random bytes, hex>
 JWT_REFRESH_SECRET=<different 48+ random bytes, hex>
 JWT_ACCESS_TTL=20m
 JWT_REFRESH_TTL=7d
 
-ADMIN_EMAIL=admin@nitinsonawanephotography.com
-ADMIN_NAME=Nitin Sonawane
+ADMIN_EMAIL=admin@example.com
+ADMIN_NAME=Photographer
 ADMIN_PASSWORD=<only needed for seeding/reset>
 
-UPLOAD_DIR=D:/inetpub/nitin-sonawane/storage/uploads
+UPLOAD_DIR=D:/inetpub/photography-portfolio/storage/uploads
 MAX_UPLOAD_MB=40
 
 REVALIDATE_URL=http://127.0.0.1:3000/revalidate
@@ -216,7 +216,7 @@ SMTP_SECURE=false
 SMTP_USER=
 SMTP_PASS=
 SMTP_FROM_EMAIL=
-SMTP_FROM_NAME=Nitin Sonawane Photography
+SMTP_FROM_NAME=Photography Portfolio
 
 BCRYPT_ROUNDS=12
 ```
@@ -229,7 +229,7 @@ by the API. The environment values are only a fallback.
 
 ```ini
 API_INTERNAL_URL=http://127.0.0.1:4000
-NEXT_PUBLIC_SITE_URL=https://nitinsonawanephotography.com
+NEXT_PUBLIC_SITE_URL=https://example.com
 REVALIDATE_SECRET=<same value as backend>
 ```
 
@@ -262,7 +262,7 @@ passwords cannot be decrypted. Losing it only forces re-entering SMTP credential
 ## 6. Build and first seed
 
 ```powershell
-cd D:\inetpub\nitin-sonawane\app
+cd D:\inetpub\photography-portfolio\app
 npm ci
 npm run build
 ```
@@ -292,7 +292,7 @@ For a production site, skip the demo seed. Create the first administrator:
 ```powershell
 $env:ADMIN_PASSWORD = 'A-Long-Unique-Password'
 cd backend
-npm run reset-admin -- admin@nitinsonawanephotography.com
+npm run reset-admin -- admin@example.com
 ```
 
 Then create galleries, upload photographs, author the biography and configure
@@ -307,10 +307,10 @@ the value contains `!`, `$` or other shell metacharacters.
 Run PowerShell **as Administrator**:
 
 ```powershell
-cd D:\inetpub\nitin-sonawane\app
+cd D:\inetpub\photography-portfolio\app
 .\deploy\scripts\setup-iis.ps1 `
-  -HostName nitinsonawanephotography.com `
-  -PhysicalPath D:\inetpub\nitin-sonawane\site
+  -HostName example.com `
+  -PhysicalPath D:\inetpub\photography-portfolio\site
 ```
 
 What the script does:
@@ -322,7 +322,7 @@ What the script does:
 
 Then:
 
-1. Open **IIS Manager → Sites → NitinSonawanePhotography → Bindings**.
+1. Open **IIS Manager → Sites → PhotographyPortfolio → Bindings**.
 2. Edit the HTTPS binding and select the TLS certificate (SNI enabled).
 3. Add `www` or additional host headers if required.
 4. Run `iisreset` if bindings were changed manually.
@@ -376,8 +376,8 @@ curl.exe -I http://127.0.0.1:3000/
 Then through IIS:
 
 ```powershell
-curl.exe https://nitinsonawanephotography.com/api/health
-curl.exe -I https://nitinsonawanephotography.com/
+curl.exe https://example.com/api/health
+curl.exe -I https://example.com/
 ```
 
 For subsequent deployments use:
@@ -415,7 +415,7 @@ destination* with `https://{host}{request_uri}` on the HTTP binding.
 Run through this after the first deployment and after every upgrade.
 
 ```powershell
-$base = "https://nitinsonawanephotography.com"
+$base = "https://example.com"
 foreach ($path in @("/", "/galleries", "/video", "/bio", "/behind-the-scenes", "/contact", "/admin/login", "/sitemap.xml", "/robots.txt")) {
   $code = curl.exe -s -o NUL -w "%{http_code}" ($base + $path)
   "$code  $path"
@@ -465,7 +465,7 @@ pm2 restart ns-api --update-env
 ### Update the application
 
 ```powershell
-cd D:\inetpub\nitin-sonawane\app
+cd D:\inetpub\photography-portfolio\app
 git pull            # or copy the new build
 .\deploy\scripts\deploy.ps1
 ```
@@ -474,8 +474,8 @@ git pull            # or copy the new build
 
 Back up **all four** components:
 
-1. **Database** — `mongodump --uri="<MONGODB_URI>" --out D:\inetpub\nitin-sonawane\backups\db\YYYYMMDD`
-2. **Uploads** — `D:\inetpub\nitin-sonawane\storage` (originals and public derivatives)
+1. **Database** — `mongodump --uri="<MONGODB_URI>" --out D:\inetpub\photography-portfolio\backups\db\YYYYMMDD`
+2. **Uploads** — `D:\inetpub\photography-portfolio\storage` (originals and public derivatives)
 3. **Environment** — `backend\.env` and `frontend\.env.local` (store encrypted)
 4. **Settings key** — `SETTINGS_ENCRYPTION_KEY` from `backend\.env`
 
@@ -487,7 +487,7 @@ is stored unencrypted in MongoDB and the uploads tree.
 **Self-service email reset.** Open `/admin/forgot-password`, enter the
 administrator email and submit. The studio sends a single-use link that expires
 after 60 minutes. The link is built from `SITE_URL`, so set that to the public
-origin (for example `https://nitinsonawanephotography.com`) and configure SMTP in
+origin (for example `https://example.com`) and configure SMTP in
 **Studio → Settings → Email / SMTP**, otherwise no email can be delivered.
 
 In development (`NODE_ENV=development`) the screen shows the reset link directly
@@ -498,8 +498,8 @@ In production, no link is ever returned to the browser.
 
 ```powershell
 $env:ADMIN_PASSWORD = 'New-Long-Password'
-cd D:\inetpub\nitin-sonawane\app\backend
-npm run reset-admin -- admin@nitinsonawanephotography.com
+cd D:\inetpub\photography-portfolio\app\backend
+npm run reset-admin -- admin@example.com
 ```
 
 Existing sessions remain valid until their access token expires (8 hours) or the

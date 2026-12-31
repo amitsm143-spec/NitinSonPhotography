@@ -83,7 +83,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
               <p className="text-[0.58rem] uppercase tracking-[0.28em] text-paper/40">
                 Studio
               </p>
-              <p className="mt-2 font-serif text-xl text-paper">Nitin Sonawane</p>
+              <p className="mt-2 font-serif text-xl text-paper">Photographer</p>
               <p className="text-[0.6rem] uppercase tracking-[0.2em] text-paper/40">
                 Archive manager
               </p>
@@ -156,7 +156,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
 
           <div className="px-4 py-8 sm:px-6 lg:px-10 lg:py-10">{children}</div>
           <footer className="border-t border-line px-4 py-6 text-[0.68rem] leading-relaxed text-muted sm:px-6 lg:px-10">
-            © 2026 Nitin Sonawane Photography. All photographs are the property of the
+            © 2026 Photography Portfolio. All photographs are the property of the
             photographer.
           </footer>
         </div>

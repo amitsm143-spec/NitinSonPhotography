@@ -134,22 +134,22 @@ const emptyPage: Paginated<Photo> = {
 };
 
 const fallbackSettings: PublicSettings = {
-  studioName: "Nitin Sonawane Photography",
+  studioName: "Photography Portfolio",
   tagline:
-    "Photojournalism, documentary essays and the archive of Dr. Nitin Sonawane.",
-  contactEmail: "hello@nitinsonawanephotography.com",
+    "Photojournalism, documentary essays and visual archives.",
+  contactEmail: "hello@example.com",
   phone: "",
   whatsapp: "",
   whatsappEnabled: false,
-  city: "Pune, Maharashtra, India",
+  city: "City, Country",
   imageProtection: true,
   logo: null,
   logoAlt: "",
   slider: [],
   socials: {},
-  seoTitle: "Nitin Sonawane Photography",
+  seoTitle: "Photography Portfolio",
   seoDescription:
-    "Thirty-five years of photojournalism: social causes, documentary essays and the archive of Dr. Nitin Sonawane.",
+    "A collection of photojournalism, social causes, and documentary essays.",
   ogImage: "",
 };
 

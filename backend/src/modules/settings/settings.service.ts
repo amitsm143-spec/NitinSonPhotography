@@ -18,14 +18,14 @@ export class SettingsService {
   private defaults(): Partial<SiteSettings> {
     return {
       key: "site",
-      studioName: "Nitin Sonawane Photography",
+      studioName: "Photography Portfolio",
       tagline:
-        "Photojournalism, documentary essays and the archive of Dr. Nitin Sonawane.",
-      contactEmail: "hello@nitinsonawanephotography.com",
+        "Photojournalism, documentary essays and the archive of the Photographer.",
+      contactEmail: "hello@example.com",
       phone: "+91 90000 00000",
       whatsapp: "919000000000",
       whatsappEnabled: false,
-      city: "Pune, Maharashtra, India",
+      city: "City, Country",
       imageProtection: true,
       logoAsset: null,
       logoAlt: "",
@@ -41,11 +41,11 @@ export class SettingsService {
         user: "",
         encryptedPass: "",
         fromEmail: "",
-        fromName: "Nitin Sonawane Photography",
+        fromName: "Photography Portfolio",
       },
-      seoTitle: "Nitin Sonawane Photography — Photojournalism & Documentary Archive",
+      seoTitle: "Photography Portfolio — Photojournalism & Documentary Archive",
       seoDescription:
-        "Thirty-five years of photojournalism: social causes, rural and urban life, documentary essays, exhibitions and the newspaper archive of Dr. Nitin Sonawane.",
+        "Thirty-five years of photojournalism: social causes, rural and urban life, documentary essays, exhibitions and the newspaper archive of the Photographer.",
     };
   }
 

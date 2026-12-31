@@ -20,12 +20,12 @@ async function main() {
   const email = (
     process.argv[2] ??
     process.env.ADMIN_EMAIL ??
-    "admin@nitinsonawanephotography.com"
+    "admin@example.com"
   )
     .trim()
     .toLowerCase();
   const password = process.argv[3] ?? process.env.ADMIN_PASSWORD;
-  const name = process.env.ADMIN_NAME ?? "Nitin Sonawane";
+  const name = process.env.ADMIN_NAME ?? "Photographer";
 
   if (!password || password.length < 8) {
     console.error(
@@ -36,7 +36,7 @@ async function main() {
   }
 
   const uri =
-    process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/nitin_sonawane_photography";
+    process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/photography_portfolio";
   console.log(`Connecting to ${uri}`);
   await mongoose.connect(uri);
 

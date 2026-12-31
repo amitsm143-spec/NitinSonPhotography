@@ -56,7 +56,7 @@ async function main() {
   }
 
   const uri =
-    process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/nitin_sonawane_photography";
+    process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/photography_portfolio";
   console.log(`\nConnecting to ${uri}`);
   await mongoose.connect(uri);
   console.log(`Connected to database "${mongoose.connection.name}"\n`);
@@ -298,7 +298,7 @@ async function main() {
   );
 
   console.log("Creating administrator…");
-  const email = (process.env.ADMIN_EMAIL ?? "admin@nitinsonawanephotography.com").toLowerCase();
+  const email = (process.env.ADMIN_EMAIL ?? "admin@example.com").toLowerCase();
   const password = process.env.ADMIN_PASSWORD ?? "Studio!2026";
   const passwordHash = await bcrypt.hash(password, Number(process.env.BCRYPT_ROUNDS ?? 12));
   await UserModel.updateOne(
@@ -307,7 +307,7 @@ async function main() {
       $set: {
         email,
         passwordHash,
-        name: process.env.ADMIN_NAME ?? "Nitin Sonawane",
+        name: process.env.ADMIN_NAME ?? "Photographer",
         role: "admin",
         active: true,
       },

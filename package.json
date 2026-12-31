@@ -1,8 +1,8 @@
 {
-  "name": "nitin-sonawane-photography",
+  "name": "photography-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Nitin Sonawane Photography — photojournalism portfolio and archive",
+  "description": "Photography portfolio and archive",
   "workspaces": [
     "frontend",
     "backend"

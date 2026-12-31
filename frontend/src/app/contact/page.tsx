@@ -10,7 +10,7 @@ export const revalidate = 300;
 export const metadata: Metadata = buildMetadata({
   title: "Contact",
   description:
-    "Write to the studio about editorial assignments, fine art prints or lectures with Dr. Nitin Sonawane.",
+    "Write to the studio about editorial assignments, fine art prints or lectures with the photographer.",
   path: "/contact",
 });
 

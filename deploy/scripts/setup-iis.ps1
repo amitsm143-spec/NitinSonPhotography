@@ -9,18 +9,18 @@
   bound to loopback ports 3000 and 4000.
 
 .EXAMPLE
-  .\setup-iis.ps1 -HostName nitinsonawanephotography.com `
-                  -PhysicalPath D:\inetpub\nitin-sonawane\site
+  .\setup-iis.ps1 -HostName example.com `
+                  -PhysicalPath D:\inetpub\photography-portfolio\site
 #>
 [CmdletBinding()]
 param(
-  [string]$SiteName = "NitinSonawanePhotography",
+  [string]$SiteName = "PhotographyPortfolio",
   [Parameter(Mandatory = $true)]
   [string]$HostName,
   [Parameter(Mandatory = $true)]
   [string]$PhysicalPath,
   [int]$HttpPort = 80,
-  [string]$AppPoolName = "NitinSonawanePhotography",
+  [string]$AppPoolName = "PhotographyPortfolio",
   [switch]$SkipHttpsBinding
 )
 

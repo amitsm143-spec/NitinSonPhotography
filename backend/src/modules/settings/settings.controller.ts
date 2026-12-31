@@ -54,7 +54,7 @@ export class SettingsController {
     if (to) {
       await this.mail.send(config, {
         to,
-        subject: "Nitin Sonawane Photography — SMTP test",
+        subject: "Photography Portfolio — SMTP test",
         html: `<p>Your studio email settings are working.</p><p>Sent from the admin panel.</p>`,
       });
     }

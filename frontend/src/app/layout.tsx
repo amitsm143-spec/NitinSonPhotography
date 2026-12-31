@@ -36,15 +36,14 @@ export async function generateMetadata(): Promise<Metadata> {
       template: `%s — ${settings.studioName}`,
     },
     keywords: [
-      "Nitin Sonawane",
       "photojournalism",
       "documentary photography",
-      "Indian photojournalist",
+      "photography portfolio",
       "social causes photography",
       "photo archive",
     ],
-    authors: [{ name: "Dr. Nitin Sonawane" }],
-    creator: "Dr. Nitin Sonawane",
+    authors: [{ name: "Photographer" }],
+    creator: "Photographer",
     formatDetection: { telephone: false, address: false, email: false },
     icons: settings.logo?.url ? { icon: settings.logo.url } : undefined,
   };

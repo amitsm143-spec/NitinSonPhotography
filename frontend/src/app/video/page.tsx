@@ -8,7 +8,7 @@ export const revalidate = 300;
 export const metadata: Metadata = buildMetadata({
   title: "Video",
   description:
-    "Documentary shorts, field dispatches, exhibition walkthroughs and interviews with Dr. Nitin Sonawane.",
+    "Documentary shorts, field dispatches, exhibition walkthroughs and interviews with the photographer.",
   path: "/video",
 });
 

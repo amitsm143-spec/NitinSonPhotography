@@ -71,7 +71,7 @@ async function bootstrap() {
   app.useGlobalInterceptors(new WrapInterceptor());
 
   const config = new DocumentBuilder()
-    .setTitle("Nitin Sonawane Photography API")
+    .setTitle("Photography Portfolio API")
     .setDescription(
       "Public archive endpoints and the protected studio administration API.",
     )

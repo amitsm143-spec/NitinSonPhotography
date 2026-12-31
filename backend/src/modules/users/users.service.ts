@@ -40,7 +40,7 @@ export class UsersService {
   }
 
   async ensureAdmin() {
-    const email = (process.env.ADMIN_EMAIL ?? "admin@nitinsonawanephotography.com")
+    const email = (process.env.ADMIN_EMAIL ?? "admin@example.com")
       .toLowerCase()
       .trim();
     const existing = await this.userModel.findOne({ email }).exec();

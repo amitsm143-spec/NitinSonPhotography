@@ -18,7 +18,7 @@ interface SiteHeaderProps {
 }
 
 export function SiteHeader({
-  studioName = "Nitin Sonawane",
+  studioName = "Photography Portfolio",
   logo,
   logoAlt,
   socials,

@@ -71,7 +71,7 @@ export default async function HomePage() {
         <div className="shell relative flex min-h-[86svh] flex-col justify-end pb-12 pt-28 lg:min-h-[92svh] lg:pb-16">
           <FadeIn delay={0.1}>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.62rem] uppercase tracking-[0.3em] text-paper/70">
-              <span className="text-bronze">Dr. Nitin Sonawane</span>
+              <span className="text-bronze">Photographer</span>
               <span className="h-px w-8 bg-paper/30" />
               <span>Photojournalism</span>
               <span className="h-px w-8 bg-paper/30" />
@@ -304,7 +304,7 @@ export default async function HomePage() {
                 />
               </div>
               <p className="mt-5 text-[0.62rem] uppercase tracking-[0.22em] text-paper/50">
-                Dr. Nitin Sonawane · Pune
+                Photographer · City, Country
               </p>
             </Reveal>
           </div>

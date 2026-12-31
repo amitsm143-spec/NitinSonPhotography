@@ -39,7 +39,7 @@ const uploadRoot = resolve(
     }),
     MongooseModule.forRootAsync({
       useFactory: () => ({
-        uri: process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/nitin_sonawane_photography",
+        uri: process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/photography_portfolio",
         autoIndex: process.env.NODE_ENV !== "production",
         serverSelectionTimeoutMS: 8000,
       }),

@@ -1,6 +1,6 @@
-# Nitin Sonawane Photography
+# Photography Portfolio
 
-A photojournalism portfolio and working archive for Dr. Nitin Sonawane: a public
+A photojournalism portfolio and working archive for the Photographer: a public
 editorial site, a protected studio CMS, and a Windows Server deployment recipe.
 
 - **Frontend** — Next.js App Router, React, TypeScript, Tailwind CSS, Motion, Lucide
@@ -100,7 +100,7 @@ auto-reply templates, settings and the administrator account.
 Seed credentials (development only):
 
 ```
-admin@nitinsonawanephotography.com
+admin@example.com
 Studio!2026
 ```
 
@@ -109,7 +109,7 @@ Change the password before deployment:
 ```powershell
 $env:ADMIN_PASSWORD = 'A-New-Strong-Password'
 cd backend
-npm run reset-admin -- admin@nitinsonawanephotography.com
+npm run reset-admin -- admin@example.com
 ```
 
 Using the environment variable avoids Windows shells mangling characters such as

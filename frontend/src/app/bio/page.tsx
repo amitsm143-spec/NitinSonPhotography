@@ -25,7 +25,7 @@ export default async function BioPage() {
     "@type": "ProfilePage",
     mainEntity: {
       "@type": "Person",
-      name: "Dr. Nitin Sonawane",
+      name: "Photographer",
       jobTitle: "Photojournalist and Documentary Photographer",
       description: bio.intro,
       url: absoluteUrl("/bio"),

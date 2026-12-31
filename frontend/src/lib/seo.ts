@@ -8,7 +8,7 @@ export function absoluteUrl(path = "/") {
 }
 
 export const defaultDescription =
-  "Thirty-five years of photojournalism: social causes, rural and urban life, documentary essays, exhibitions and the newspaper archive of Dr. Nitin Sonawane.";
+  "Thirty-five years of photojournalism: social causes, rural and urban life, documentary essays, exhibitions and the photo archive.";
 
 export function buildMetadata(input: {
   title: string;
@@ -33,7 +33,7 @@ export function buildMetadata(input: {
       title: input.title,
       description,
       url,
-      siteName: "Nitin Sonawane Photography",
+      siteName: "Photography Portfolio",
       type: input.type ?? "website",
       locale: "en_IN",
       images: [{ url: image, width: 1200, height: 630, alt: input.title }],
@@ -52,7 +52,7 @@ export function personJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Dr. Nitin Sonawane",
+    name: "Photographer",
     jobTitle: "Photojournalist and Documentary Photographer",
     description:
       "Veteran photojournalist with more than 35 years of experience documenting social causes through photography and writing.",
@@ -71,7 +71,7 @@ export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    name: "Nitin Sonawane Photography",
+    name: "Photography Portfolio",
     description: defaultDescription,
     url: siteUrl,
     areaServed: "India",
@@ -120,7 +120,7 @@ export function photoJsonLd(photo: {
       : undefined,
     creator: {
       "@type": "Person",
-      name: "Dr. Nitin Sonawane",
+      name: "Photographer",
     },
   };
 }

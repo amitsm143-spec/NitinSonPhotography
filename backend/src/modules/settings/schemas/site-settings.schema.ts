@@ -29,10 +29,10 @@ export class SiteSettings {
   @Prop({ default: "site", unique: true })
   key: string;
 
-  @Prop({ default: "Nitin Sonawane Photography" })
+  @Prop({ default: "Photography Portfolio" })
   studioName: string;
 
-  @Prop({ default: "Photojournalism, documentary essays and the archive of Dr. Nitin Sonawane." })
+  @Prop({ default: "Photojournalism, documentary essays and the archive of the Photographer." })
   tagline: string;
 
   @Prop({ default: "" })
@@ -47,7 +47,7 @@ export class SiteSettings {
   @Prop({ default: false })
   whatsappEnabled: boolean;
 
-  @Prop({ default: "Pune, Maharashtra, India" })
+  @Prop({ default: "City, Country" })
   city: string;
 
   @Prop({ default: true })

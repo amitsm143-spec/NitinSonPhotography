@@ -93,7 +93,7 @@ export default function AdminForgotPasswordPage() {
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
                 className="w-full border border-line bg-white px-3.5 py-3 text-sm outline-none focus:border-bronze"
-                placeholder="admin@nitinsonawanephotography.com"
+                placeholder="admin@example.com"
               />
             </label>
 
